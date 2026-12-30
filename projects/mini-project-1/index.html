@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mini Project 1: build a simple one-to-one messaging application. Distributed Systems, Spring 2027, IIIT Hyderabad.">
+  <title>Mini Project 1: A Simple Messaging Application</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header>
+    <p class="back-link"><a href="../../#projects">Distributed Systems, Spring 2027</a></p>
+    <h1>Mini Project 1</h1>
+    <p>A Simple Messaging Application</p>
+    <p class="course-meta">IIIT Hyderabad, Spring 2027. <strong>10 marks.</strong></p>
+  </header>
+  <main id="main">
+    <p>Build a small WhatsApp-like application for one-to-one text messaging. A command-line
+      interface (CLI) is sufficient. You may assume that the server remains online.</p>
+    <p class="downloads"><a href="MP1-Project-Brief.pdf">Project brief (PDF)</a><a href="MP1-Project-Brief.docx">Project brief (Word)</a></p>
+    <section aria-labelledby="milestones-title">
+      <h2 id="milestones-title">Milestones and deadlines</h2>
+      <table>
+        <caption class="visually-hidden">Project deliverables and deadlines</caption>
+        <thead><tr><th scope="col">Milestone</th><th scope="col">Deliverable</th><th scope="col">Deadline</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Design</th><td>Complete the pen-and-paper design activity on <time datetime="2027-01-02">2 January 2027</time>. You may then use AI to refine your design before submitting it.</td><td><time datetime="2027-01-11">11 January 2027</time></td></tr>
+          <tr><th scope="row">Baseline</th><td>Implement messaging assuming all participating users are online.</td><td><time datetime="2027-01-18">18 January 2027</time></td></tr>
+          <tr><th scope="row">Offline users</th><td>Support messages to an offline recipient. Deliver them when the recipient reconnects.</td><td><time datetime="2027-01-25T23:00:00+05:30">25 January 2027,<br>11:00 p.m. IST</time></td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section aria-labelledby="activity-title">
+      <h2 id="activity-title">In-class design activity</h2>
+      <p>Work with pen and paper on <time datetime="2027-01-02">2 January 2027</time>.
+        You may discuss ideas with classmates, but everyone must write their own design.
+        Include your own name and roll number. No joint submissions are allowed.</p>
+      <p class="downloads"><a href="MP1-In-class-Design-Worksheet.pdf">Activity prompts (PDF)</a><a href="MP1-In-class-Design-Worksheet.docx">Activity prompts (Word)</a></p>
+      <p>Keep your original in-class design. For the design submission, submit your revised design,
+        briefly explain what changed and disclose any AI assistance.</p>
+    </section>
+    <section aria-labelledby="ordering-title">
+      <h2 id="ordering-title">Ordering and duplicate delivery</h2>
+      <p>Consider messages sent by one user to another. Can they arrive out of order or more than once?
+        Explain how your implementation handles these possibilities, or identify them as limitations.
+        No ordering across different senders is required.</p>
+    </section>
+    <section aria-labelledby="ai-title">
+      <h2 id="ai-title">AI usage</h2>
+      <p><strong>Implement the backend without AI assistance.</strong> AI may be used to refine your design
+        after the in-class activity and, optionally, to build a frontend. A frontend is not required.
+        Briefly disclose any AI use in your submission.</p>
+    </section>
+    <section aria-labelledby="submission-title">
+      <h2 id="submission-title">Submission</h2>
+      <p>All submissions must be individual. No joint submissions are allowed. Submit your design
+        for the first milestone. For each implementation milestone, include source code and brief
+        instructions to run it. In the final version, demonstrate an online exchange and a message
+        sent while the recipient is offline, then received after reconnection. State assumptions and limitations.</p>
+    </section>
+  </main>
+  <footer><p><a href="../../">Course home</a></p><p>Dr. Suresh Purini, IIIT Hyderabad</p></footer>
+</body>
+</html>
