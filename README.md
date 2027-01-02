@@ -10,6 +10,7 @@ Course website and released materials for Dr. Suresh Purini’s Distributed Syst
 - `index.html`: course details, lecture list, mini projects, assessment and references.
 - `style.css`: shared styling, with no framework, JavaScript or external fonts.
 - `projects/mini-project-1/`: project page, brief and in-class activity in PDF and Word formats.
+- `slides/`: lecture slides released after class.
 
 ## Preview locally
 
